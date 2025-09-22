@@ -1,11 +1,14 @@
 @import "tailwindcss";
 
-:root {
-  scroll-behavior: smooth;
+:root{
+    scroll-behavior:smooth;
 }
 
-@layer components {
+@layer base {
   .container {
-    @apply flex flex-col justify-between min-h-screen;
+    @apply flex flex-col h-screen justify-between;
+    & main{
+        @apply w-screen overflow-auto;
+    }
   }
 }

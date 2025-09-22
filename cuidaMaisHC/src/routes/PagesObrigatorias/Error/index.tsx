@@ -1,3 +1,7 @@
 export default function Error(){
-    return <h1>Error 404 - Not Found</h1>;
+    return(
+        <main>
+            <h1>Error 404 - Not Found</h1>;
+        </main>
+    );
 }
