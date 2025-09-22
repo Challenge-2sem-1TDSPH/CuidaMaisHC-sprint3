@@ -11,8 +11,9 @@ import Contato from './routes/PagesObrigatorias/Contato';
 import Agendamento from './routes/PagesSolucao/Agendamento';
 import Calendario from './routes/PagesSolucao/Calendario';
 import Login from './routes/PagesSolucao/Login';
-import Cadasro from './routes/PagesSolucao/Cadastro';
+import Cadastro from './routes/PagesSolucao/Cadastro';
 import LoginOrCreateAccount from './routes/PagesSolucao/LoginOrCreateAccount';
+import Guia from './routes/PagesSolucao/Guia';
 
 const router = createBrowserRouter([
   {path:"/", element: <App/>, errorElement: <Error/>, children:[
@@ -23,8 +24,9 @@ const router = createBrowserRouter([
     {path:"/agendamento", element:<Agendamento/>},
     {path:"/calendario", element:<Calendario/>},
     {path:"/login-or-create-account", element: <LoginOrCreateAccount/>},
-    {path:"/login-or-create-account/login", element:<Login/>},
-    {path:"/login-or-create-account/cadastro", element: <Cadasro/>},
+    {path:"/login-or-create-account/login/:cpf", element:<Login/>},
+    {path:"/login-or-create-account/cadastro/:cpf", element: <Cadastro/>},
+    {path:"/guia", element:<Guia/>}
   ]}
 ]);
 
