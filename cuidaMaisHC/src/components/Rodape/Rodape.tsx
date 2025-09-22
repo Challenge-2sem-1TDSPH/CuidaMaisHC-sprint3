@@ -6,6 +6,7 @@ export default function Rodape(){
         <footer>
             <p>&copy; 2025 Cuida Mais HC - Todos os direitos reservados</p>
             <div>
+                <h1>Contato</h1>
                 <p>
                     <a target="_blank" rel="noopner noreferrer" href="https://web.facebook.com/hospitaldasclinicasdafmusp"><FaFacebook /></a> |
                     <a target="_blank" rel="noopner noreferrer" href="https://www.instagram.com/hospitalhcfmusp/"><FaInstagram /></a> |

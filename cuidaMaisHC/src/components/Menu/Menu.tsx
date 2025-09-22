@@ -9,7 +9,7 @@ export default function Menu(){
           <Link to="/integrantes"> Integrantes</Link> | 
           <Link to="/agendamento"> Agendamento </Link> |
           <Link to="/calendario"> Calendário </Link> |
-          <Link to="/login-or-create-account"> Login/Cadastro </Link> |
+          <Link to="/login-or-create-account"> Entrar </Link> |
           <Link to="/guia"> Guia Rápido </Link> 
         </div>
     );
