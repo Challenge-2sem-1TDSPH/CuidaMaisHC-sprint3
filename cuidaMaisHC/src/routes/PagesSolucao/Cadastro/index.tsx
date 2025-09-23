@@ -18,12 +18,12 @@ export default function Cadasro(){
         })
         alert("Cadastro feito com sucesso!");
         navigate("/");
-    })
-
+    });
+ 
     return(
         <main>
             <h1>Cadastro</h1>
-            <p>Vc nao possui cadastro, se cadastre de forma gratuita</p>
+            <p>Você não possui cadastro, cadastre-se agora</p>
             <FormCadastro
                 register={register}
                 onSubmit={onSubmit}

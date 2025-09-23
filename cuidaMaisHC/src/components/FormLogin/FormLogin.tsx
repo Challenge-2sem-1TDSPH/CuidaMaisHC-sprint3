@@ -8,14 +8,14 @@ export default function FormLogin({register, onSubmit}: TipoPropsFormLogin){
                 <form onSubmit={onSubmit}>
                     <div>
                         <label>Cpf: </label>
-                        <input type="text" {...register("cpf", { required: true, maxLength: 11})}/>
+                        <input type="text" {...register("cpf", { required: true, maxLength: 11})} readOnly/>
                     </div>
                     <div>
                         <label>Senha: </label>
                         <input type="password" {...register("senha", { required: true, maxLength: 50})}/>
                     </div>
                     <div>
-                        <button type="submit">Cadastrar</button>
+                        <button type="submit">Entrar</button>
                     </div>
                 </form>
             </div>
