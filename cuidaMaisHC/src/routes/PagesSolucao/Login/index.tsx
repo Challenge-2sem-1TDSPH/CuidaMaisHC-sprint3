@@ -1,6 +1,6 @@
 import { useNavigate, useParams } from "react-router-dom";
 import FormLogin from "../../../components/FormLogin/FormLogin";
-import type { tipoLogin } from "../../../types/tipoLogin";
+import type { tipoLogin } from "../../../types/tipoForm/tipoLogin";
 import { useForm } from "react-hook-form";
 import { useEffect } from "react";
 

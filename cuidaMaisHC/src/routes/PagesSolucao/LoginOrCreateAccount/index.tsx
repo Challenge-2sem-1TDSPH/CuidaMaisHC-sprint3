@@ -1,7 +1,7 @@
 import { useNavigate } from "react-router-dom";
 import FormloginOrCreateAccount from "../../../components/FormLoginOrCreateAccont/FormLoginOrCreateAccont";
 import { useForm } from "react-hook-form";
-import type { tipoLoginOrCreateAccount } from "../../../types/tipoLoginOrCreateAccount";
+import type { tipoLoginOrCreateAccount } from "../../../types/tipoForm/tipoLoginOrCreateAccount";
 
 export default function LoginOrCreateAccount(){
     const navigate = useNavigate();
@@ -26,7 +26,7 @@ export default function LoginOrCreateAccount(){
 
     return(
         <main>
-            <h1>Entre ou Crie uma Conta</h1>
+            <h1>Entre ou crie uma conta</h1>
             <FormloginOrCreateAccount
             register={register}
             onSubmit={onSubmit}

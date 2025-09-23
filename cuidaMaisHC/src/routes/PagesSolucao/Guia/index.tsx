@@ -10,7 +10,10 @@ export default function Guia(){
             </div>
             <div>
                 <h1>Robô</h1>
-                <p>Olá! Sou seu assistente de consultas, pronto para ajudar a marcar, lembrar e acompanhar suas consultas médicas. Estou à disposição para tirar dúvidas ou ajudar.</p>
+                <p>Olá! Sou seu assistente de consultas, pronto para te ajudar. Estou à disposição para tirar dúvidas ou ajudar.</p>
+            </div>
+            <div>
+
             </div>
         </main>
     );

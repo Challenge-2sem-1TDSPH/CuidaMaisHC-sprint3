@@ -1,7 +1,7 @@
 import { useNavigate } from "react-router-dom";
 import FormCadastro from "../../../components/FormCadastro/FormCadastro";
 import { useForm } from "react-hook-form";
-import type { tipoCadastro } from "../../../types/tipoCadastro";
+import type { tipoCadastro } from "../../../types/tipoForm/tipoCadastro";
 
 export default function Cadasro(){
 
@@ -18,8 +18,8 @@ export default function Cadasro(){
         })
         alert("Cadastro feito com sucesso!");
         navigate("/");
-    });
- 
+    }); 
+  
     return(
         <main>
             <h1>Cadastro</h1>

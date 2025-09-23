@@ -1,4 +1,4 @@
-import type { TipoPropsFormLogin } from "../../types/tipoFormLogin";
+import type { TipoPropsFormLogin } from "../../types/Forms/tipoFormLogin"
 
 export default function FormLogin({register, onSubmit}: TipoPropsFormLogin){
     return(

@@ -1,7 +1,7 @@
-import type { TipoPropsFormCadastro } from "../../types/tipoFormCadastro";
+import type { TipoPropsFormCadastro } from "../../types/Forms/tipoFormCadastro";
 
 export default function FormCadastro({register, onSubmit}: TipoPropsFormCadastro){
-    return(
+    return( 
         <div>
             <h1>Crie sua conta</h1>
             <div>
