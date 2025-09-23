@@ -24,8 +24,8 @@ const router = createBrowserRouter([
     {path:"/agendamento", element:<Agendamento/>},
     {path:"/calendario", element:<Calendario/>},
     {path:"/login-or-create-account", element: <LoginOrCreateAccount/>},
-    {path:"/login-or-create-account/login/:cpf", element:<Login/>},
-    {path:"/login-or-create-account/cadastro/:cpf", element: <Cadastro/>},
+    {path:"/login-or-create-account/login", element:<Login/>},
+    {path:"/login-or-create-account/cadastro", element: <Cadastro/>},
     {path:"/guia", element:<Guia/>}
   ]}
 ]);

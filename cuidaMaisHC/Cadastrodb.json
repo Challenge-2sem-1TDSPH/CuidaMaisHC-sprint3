@@ -1,0 +1,21 @@
+{
+    "usuarios":[
+       {"cpf": "44750255831",
+        "telefone": "11969787666",
+        "nome": "Moisés Waidemann",
+        "senha": "Moises@12"   
+        },
+        {
+        "cpf": "08134732925",
+        "telefone": "11942282107",
+        "nome": "Gabriel Sbranna",
+        "senha": "Sbranna098@"   
+        },
+        {
+        "cpf": "38470567861",
+        "telefone": "11977581297",
+        "nome": "Thiago Mota",
+        "senha": "Mota123@"   
+        }
+    ]
+}

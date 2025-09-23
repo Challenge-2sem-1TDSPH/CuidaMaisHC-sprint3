@@ -3,4 +3,4 @@ export type tipoCadastro =  {
     telefone: string;
     nome: string;
     senha: string;
-}
+} 
