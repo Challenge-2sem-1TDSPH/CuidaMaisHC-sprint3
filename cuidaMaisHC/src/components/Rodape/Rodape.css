@@ -1,0 +1,17 @@
+
+@layer components {
+  footer {
+    @apply text-[1.2rem] text-[var(--color-font-rodape)] font-bold flex flex-col text-center bg-[var(--bg-rodape)] p-5;
+    & h1{
+        @apply m-4;
+    }
+    & div p {
+        @apply flex flex-wrap gap-7 justify-center;
+        & a{
+            @apply text-2xl;
+        }
+    }
+  }
+}
+
+
