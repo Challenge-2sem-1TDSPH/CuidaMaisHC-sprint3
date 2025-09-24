@@ -1,0 +1,8 @@
+@layer components {
+  .opcaosMenu {
+    @apply flex flex-col;     
+  }
+  .opcao{
+    @apply flex items-center justify-center bg-[var(--btn-color-menu)] w-[var(--btn-tamanho-X-menu)] h-[var(--btn-tamanho-Y-menu)] text-[1.2rem] text-center text-white font-bold rounded-2xl;
+  }
+}
