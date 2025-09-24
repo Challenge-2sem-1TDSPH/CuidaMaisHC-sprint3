@@ -2,15 +2,15 @@ import { Link } from "react-router-dom";
 
 export default function Menu(){
     return(
-        <div>
-          <Link to="/">Home</Link> |
-          <Link to="/FAQ"> Dúvidas Frequentes</Link> | 
-          <Link to="/contato"> Contato</Link> |
-          <Link to="/integrantes"> Integrantes</Link> | 
-          <Link to="/agendamento"> Agendamento </Link> |
-          <Link to="/calendario"> Calendário </Link> |
-          <Link to="/login-or-create-account"> Entrar </Link> |
-          <Link to="/guia"> Guia Rápido </Link> 
+        <div className="opcaosMenu">
+          <Link className="opcao" to="/">Home</Link>
+          <Link className="opcao"  to="/FAQ">Dúvidas Frequentes</Link>
+          <Link className="opcao" to="/contato">Contato</Link>
+          <Link className="opcao" to="/integrantes">Integrantes</Link>
+          <Link className="opcao" to="/agendamento">Agendamento</Link>
+          <Link className="opcao" to="/calendario">Calendário</Link>
+          <Link className="opcao" to="/login-or-create-account">Entrar</Link>
+          <Link className="opcao" to="/guia">Guia Rápido</Link> 
         </div>
     );
 }
