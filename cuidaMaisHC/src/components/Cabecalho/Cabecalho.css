@@ -1,0 +1,15 @@
+@layer components {
+  header {
+    @apply flex flex-col gap-5 p-7;
+    & div{
+      @apply flex flex-wrap justify-between items-center gap-5; 
+      & h1{
+        @apply font-bold text-[1.2rem] text-[var(--color-font-black)];
+      }
+    }
+  }
+
+  header img {
+    @apply w-[var(--img-logo)];
+  }
+}
