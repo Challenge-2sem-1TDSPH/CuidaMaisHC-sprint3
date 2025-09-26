@@ -14,11 +14,13 @@ import Login from './routes/PagesSolucao/Login';
 import Cadastro from './routes/PagesSolucao/Cadastro';
 import LoginOrCreateAccount from './routes/PagesSolucao/LoginOrCreateAccount';
 import Guia from './routes/PagesSolucao/Guia';
+import IntegrantesDetails from './routes/PagesObrigatorias/IntegranteDetails';
 
 const router = createBrowserRouter([
   {path:"/", element: <App/>, errorElement: <Error/>, children:[
     {path:"/", element:<Home/>},
     {path:"/integrantes", element: <Integrantes/>},
+    {path:"/integrantes/:id", element: <IntegrantesDetails/>},
     {path:"/FAQ", element: <FAQ/>},
     {path:"/contato", element:<Contato/>},
     {path:"/agendamento", element:<Agendamento/>},

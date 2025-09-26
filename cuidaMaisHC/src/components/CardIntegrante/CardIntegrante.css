@@ -1,0 +1,11 @@
+@layer base{
+    .cardIntegrante{
+        @apply flex flex-col justify-center gap-2 items-center shadow-2xl w-[var(--size-X-card-intg)] h-[var(--size-Y-card-intg)] rounded-2xl  m-10;
+        & h2{
+            @apply font-bold text-[1rem] text-[var(--color-font-black)] text-center
+        }
+    }
+    .imgIntegrantes{
+        @apply w-[var(--img-integrantes)] rounded-lg;
+    }
+}
