@@ -25,7 +25,7 @@ export default function LoginOrCreateAccount(){
   }); 
 
     return(
-        <main>
+        <main className="pageLoginOrCreate">
             <h1>Entre ou crie uma conta</h1>
             <FormloginOrCreateAccount
             register={register}
