@@ -39,7 +39,7 @@ export default function Login(){
  
 
     return(
-        <main>
+        <main className="pageLogin">
             <h1>Faça login na sua conta</h1>
             <FormLogin
             register={register}

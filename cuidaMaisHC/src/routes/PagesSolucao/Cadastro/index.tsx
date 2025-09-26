@@ -21,7 +21,7 @@ export default function Cadasro(){
     }); 
   
     return(
-        <main>
+        <main className="pageCadastro">
             <h1>Cadastro</h1>
             <p>Você não possui cadastro, cadastre-se agora</p>
             <FormCadastro

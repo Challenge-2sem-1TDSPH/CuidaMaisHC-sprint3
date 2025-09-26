@@ -1,32 +1,31 @@
-import moises from "../../../../public/Images/ImgPagesObrigatorias/Integrantes/Moises.jpeg"
-import gabriel from "../../../../public/Images/ImgPagesObrigatorias/Integrantes/Gabriel.jpeg"
-import thiago from "../../../../public/Images/ImgPagesObrigatorias/Integrantes/Thiago.jpeg"
+import { Link, useParams } from "react-router-dom";
+import { useEffect, useState } from "react";
+import type { TipoIntegrante } from "../../../types/Integrantes/tipoIntegrante";
+import CardIntegrantes from "../../../components/CardIntegrante/CardIntegrante";
 
 export default function Integrantes(){
+    const{ id } = useParams<string>();
+    const [integrantes, setIntegrantes] = useState<TipoIntegrante[]>([]);
+
+    useEffect(() => {
+        const fetchdata = async ()=>{
+            const response = await fetch('http://localhost:3001/integrantes');
+            const data: TipoIntegrante[] = await response.json();
+            setIntegrantes(data);
+        }
+        fetchdata();
+    }, [id]);
+
     return(
-        <main>
+        <main className="pageIntegrante">
             <h1>Integrantes</h1>
-            <div>
-                <img src={moises} alt="Foto do Moisés" />
-                <div>
-                    <h2>Moisés Waidemann</h2>
-                    <p>Olá! sou o Moisés Waidemann Molinillo Júnior, tenho 18 anos, estudo Análise e Desenvolvimentos de Sistema na Fiap, da turma 1TDSPH manhã.</p>
-                </div>
+            <div className="integrante">{integrantes.map((i) => (
+                <Link to={`/integrantes/${i.id}`}>
+                    <CardIntegrantes integrante={i}/>
+                </Link>
+            ))}
             </div>
-            <div>
-                <img src={gabriel} alt="Foto do Gabriel" />
-                <div>
-                    <h2>Gabriel Sbranna</h2>
-                    <p>Olá, sou o Gabriel Sbrana Campos. Tenho 18 anos, sou estudante de Análise e Desenvolvimento de Sistemas na FIAP, estou desenvolvendo uma solução para o Hospital das Clínicas, da turma 1TDSPH.</p>
-                </div>
-            </div>
-            <div>
-                <img src={thiago} alt="Foto do Thiago" />
-                <div>
-                    <h2>Thiago Mota</h2>
-                    <p>Olá, sou o Thiago Rodriguez da Mota. Tenho 20 anos, sou estudante de Análise e Desenvolvimento de Sistemas na FIAP, estou desenvolvendo uma solução para o Hospital das Clínicas.</p>
-                </div>
-            </div>
+            <p>Clique no Card para ver detalhes dos integrantes</p>
         </main>
     );
 }

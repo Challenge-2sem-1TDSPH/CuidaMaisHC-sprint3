@@ -19,13 +19,12 @@ export default function Agendamento(){
     });
 
     return(
-        <main>
+        <main className="pageAgendamento">
             <h1>Agendamento</h1>
             <FormAgendamento
                 register={register}
                 onSubmit={onSubmit}
             />
-
         </main>
     );
 }
