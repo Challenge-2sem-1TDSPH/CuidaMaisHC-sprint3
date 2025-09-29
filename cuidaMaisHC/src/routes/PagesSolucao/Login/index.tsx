@@ -3,6 +3,8 @@ import FormLogin from "../../../components/FormLogin/FormLogin";
 import type { tipoLogin } from "../../../types/tipoForm/tipoLogin";
 import { useForm } from "react-hook-form";
 import { useEffect } from "react";
+const URL_API = import.meta.env.VITE_API_URL_USUARIOS
+
 
 export default function Login(){
     const { cpf } = useParams<{ cpf: string }>();
@@ -17,7 +19,7 @@ export default function Login(){
 
     const onSubmit = handleSubmit(async (data) => {
     try {
-      const response = await fetch(`http://localhost:3001/usuarios?cpf=${data.cpf}`);
+      const response = await fetch(`${URL_API}?cpf=${data.cpf}`);
       const usuarios = await response.json();
 
       if (usuarios.length === 0) {
