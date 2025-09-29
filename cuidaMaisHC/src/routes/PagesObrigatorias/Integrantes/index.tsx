@@ -2,6 +2,7 @@ import { Link, useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
 import type { TipoIntegrante } from "../../../types/Integrantes/tipoIntegrante";
 import CardIntegrantes from "../../../components/CardIntegrante/CardIntegrante";
+const URL_API = import.meta.env.VITE_API_URL_INTEGRANTES
 
 export default function Integrantes(){
     const{ id } = useParams<string>();
@@ -9,7 +10,7 @@ export default function Integrantes(){
 
     useEffect(() => {
         const fetchdata = async ()=>{
-            const response = await fetch('http://localhost:3001/integrantes');
+            const response = await fetch(URL_API);
             const data: TipoIntegrante[] = await response.json();
             setIntegrantes(data);
         }
