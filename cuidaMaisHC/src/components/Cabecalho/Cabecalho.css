@@ -2,14 +2,23 @@
   header {
     @apply flex flex-col gap-5 p-7 shadow-lg;
     & div{
-      @apply flex flex-wrap justify-between items-center gap-5; 
+      @apply flex flex-wrap justify-center items-center gap-5; 
       & h1{
         @apply font-bold text-[1.2rem] text-[var(--btn-color-menu)];
       }
+      & .tituloHeader{
+        @apply flex gap-20;
+      }
     }
-  }
+    & .return{
+      @apply w-[10vw] h-[6vh] rounded-full fixed bg-[var(--btn-color-menu-atual)];
+      & p{
+        @apply text-white text-[1.5rem];
+      }
+    }
+  } 
 
   header img {
-    @apply w-[var(--img-logo)];
+    @apply w-[var(--img-logo)] ;
   }
 }
