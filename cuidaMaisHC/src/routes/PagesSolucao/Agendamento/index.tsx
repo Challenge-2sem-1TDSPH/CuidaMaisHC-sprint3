@@ -1,35 +1,31 @@
-import { useEffect, useState } from "react";
-import { useParams, Link  } from "react-router-dom";
-import type { TipoIntegrante } from "../../../types/Integrantes/tipoIntegrante";
-import { FaGithub, FaLinkedin} from "react-icons/fa";
+import { useNavigate } from "react-router-dom";
+import FormAgendamento from "../../../components/FormAgendamento/FormAgendamento";
+import { useForm } from "react-hook-form";
+import type { tipoAgendamento } from "../../../types/tipoForm/tipoAgendamento";
 
+export default function Agendamento(){
 
-export default function IntegrantesDetails(){
-    const {id} = useParams<string>();
-
-    const [integrante, setIntegrante] = useState<TipoIntegrante>();
-
-    useEffect(()=> {
-        const fetchdata = async()=>{
-            const response = await fetch(`http://localhost:3001/integrantes/${id}`);
-            const data: TipoIntegrante = await response.json();
-            setIntegrante(data);
-        }
-        fetchdata();
+    const navigate = useNavigate(); 
+    const { register, handleSubmit } = useForm<tipoAgendamento>();
+    const onSubmit = handleSubmit (async (data) => {
+        await fetch("http://localhost:3001/agendamentos", {
+            method: "POST", 
+            headers: {"Content-Type": "application/json"
+            }, 
+            body: JSON.stringify(data)
+        });
+        alert("Agendamento realizado com sucesso!");
+        navigate("/");
     });
+
     return(
-        <main className="pageDetails">
-            <h1 className="text">Detalhes do {integrante?.nome}</h1>
-            <div>
-                <div className="detailIntegrante">
-                    <img className="imgIntegrantes" src={integrante?.urlImg} alt={`Imagem do ${integrante?.nome}`} />
-                    <p>{integrante?.paragrafo}</p>
-                    <div className="btnIntegrantes">
-                        <Link className="btnGit" target="_blank" rel="noopner noreferrer" to={`${integrante?.urlGit}`}><FaGithub/></Link>
-                        <Link className="btnlinkedIn" target="_blank" rel="noopner noreferrer" to={`${integrante?.urlLinkedIn}`}><FaLinkedin/></Link>  
-                    </div>
-                </div>
-            </div>
+        <main className="pageAgendamento">
+            <h1>Agendamento</h1>
+            <FormAgendamento
+                register={register}
+                onSubmit={onSubmit}
+            />
+
         </main>
     );
 }

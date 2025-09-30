@@ -1,0 +1,14 @@
+@layer routes{
+    .pageFAQ{
+        @apply my-10 p-5;
+        & .duvidas{
+            @apply p-5 my-10 bg-[var(--color-faq)] rounded-md shadow-lg;
+        }
+        h1{
+            @apply font-bold text-center text-[1.2rem]
+        }
+        h2{
+            @apply font-bold m-2;
+        }
+    }
+}

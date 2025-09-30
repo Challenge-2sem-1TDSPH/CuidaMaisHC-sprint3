@@ -5,11 +5,10 @@ import { FiArrowLeft } from 'react-icons/fi';
 
 export default function Cabecalho(){
     const {id} = useParams<string>();
-    const { cpf } = useParams<{ cpf: string }>();
     const location = useLocation();
     const isHome = location.pathname === "/";
     const isIntegrantesDetails = location.pathname.startsWith("/integrantes/") && id;
-    const isLogin = location.pathname.startsWith("/login-or-create-account/login/") && cpf;
+
     return(
         <header>
             <div className="tituloHeader">

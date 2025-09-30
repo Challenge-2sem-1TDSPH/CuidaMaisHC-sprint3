@@ -1,9 +1,8 @@
 export default function FAQ(){
     return(
-        <main>
-            <h1>Dúvidas Frequentes</h1>
-            <h2>Como podemos te ajudar?</h2>
-            <div>
+        <main className="pageFAQ">
+            <h1>Como podemos te ajudar?</h1>
+            <div className="duvidas">
                 <h1>Agendamento de consultas</h1>
                 <div>
                     <h2>Como agendar uma consulta?</h2>
@@ -14,9 +13,9 @@ export default function FAQ(){
                     <p>Sim. Para remarcar ou cancelar, entre em contato conosco com pelo menos 24 horas de antecedência.</p>
                     <h2>Receberei algum lembrete da consulta?</h2>
                     <p>Sim, enviamos lembretes automáticos por WhatsApp, SMS ou ligação um dia antes da consulta.</p>
-                </div>
+                </div> 
             </div>
-            <div>
+            <div className="duvidas"> 
                 <h1>Atendimento</h1>
                 <div>
                     <h2>Qual o horário de funcionamento das unidades?</h2>
@@ -29,7 +28,7 @@ export default function FAQ(){
                     <p>Sim, é permitido. Para menores, pessoas com mobilidade reduzida ou em situação especial, o acompanhante é recomendado.</p>
                 </div>
             </div>
-            <div>
+            <div className="duvidas">
                 <h1>Documentação</h1>
                 <div>
                     <h2>Quais documentos preciso levar para o atendimento?</h2>
@@ -42,7 +41,7 @@ export default function FAQ(){
                     <p>Sim. É necessário apresentar certidão de nascimento ou RG da criança e documento do responsável legal.</p>
                 </div>
             </div>
-            <div>
+            <div className="duvidas">
                 <h1>Acessibilidade</h1>
                 <div>
                     <h2>O hospital possui acessos adaptados para cadeirantes?</h2>

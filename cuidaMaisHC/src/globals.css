@@ -56,6 +56,7 @@
   --size-Y-detail-intg: 60vh;
   --btn-size-X-detail: 10vw; 
   --btn-size-Y-detail:5vh;
+  --color-faq: #bbe0f1;
 }
 
 @layer base {
