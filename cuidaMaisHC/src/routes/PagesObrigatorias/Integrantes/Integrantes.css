@@ -1,6 +1,6 @@
 @layer routes{
     .pageIntegrante {
-        @apply flex flex-col items-center my-10;
+        @apply text-center flex flex-col items-center my-10;
     }
     .pageIntegrante h1{
         @apply font-bold text-[1.2rem] text-[var(--btn-color-menu)] text-center;
