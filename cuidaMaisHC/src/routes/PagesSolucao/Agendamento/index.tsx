@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useParams, Link  } from "react-router-dom";
 import type { TipoIntegrante } from "../../../types/Integrantes/tipoIntegrante";
 import { FaGithub, FaLinkedin} from "react-icons/fa";
-const URL_API = import.meta.env.VITE_API_URL_INTEGRANTES
+
 
 export default function IntegrantesDetails(){
     const {id} = useParams<string>();
@@ -11,7 +11,7 @@ export default function IntegrantesDetails(){
 
     useEffect(()=> {
         const fetchdata = async()=>{
-            const response = await fetch(`${URL_API}/${id}`);
+            const response = await fetch(`http://localhost:3001/integrantes/${id}`);
             const data: TipoIntegrante = await response.json();
             setIntegrante(data);
         }
