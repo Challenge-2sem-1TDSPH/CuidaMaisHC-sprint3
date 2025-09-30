@@ -1,0 +1,39 @@
+ @layer routes{
+    .pageHome{
+        @apply  p-5;
+        & h1{
+            @apply text-[1.2rem] font-bold text-center;
+        }
+
+        & .sobre{
+            @apply my-16 flex flex-col gap-2 m-6;
+        }
+
+        & .beneficios{
+            @apply my-16 flex flex-col text-[1.2rem] gap-5 items-center;
+        }
+
+        & .cuidaMais{
+            @apply m-16 flex flex-col text-center items-center gap-3;
+        }
+
+        & .comoChegar{
+            @apply my-16 flex flex-col items-center  m-6 gap-5;
+            & .endereco{
+                @apply font-bold text-center;
+            }
+        }
+
+        & .integrantes{
+            @apply my-16 flex flex-col m-6 gap-5 items-center;
+        }
+
+        & .iconeBeneficios{
+            @apply text-[var(--btn-color-menu)] font-bold text-[2rem];
+        }
+
+        & .btnCuidaMais{
+            @apply flex items-center justify-center bg-[var(--btn-color-menu)] w-[40vw] h-[4vh] text-[1rem] text-center text-white font-bold rounded-2xl;
+        }
+    }
+ }
