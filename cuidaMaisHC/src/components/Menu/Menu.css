@@ -1,11 +1,25 @@
 @layer components {
   .opcaosMenu {
-    @apply flex flex-col m-5 ;     
+    @apply flex flex-col m-5 mt-[10rem] justify-center items-center gap-5 p-4 sm:mt-[13.3rem] md:mt-[14.5rem];     
   }
   .opcao{
-    @apply flex items-center justify-center bg-[var(--btn-color-menu)] w-[var(--btn-size-X-menu)] h-[var(--btn-size-Y-menu)] text-[1.2rem] text-center text-white font-bold rounded-2xl shadow-2xl shadow-lg;
+    @apply flex items-center justify-center bg-[var(--btn-color-menu)] w-[var(--btn-size-X-menu)] h-[var(--btn-size-Y-menu)] text-[1.2rem] text-center text-white font-bold rounded-2xl shadow-2xl shadow-lg sm:text-[1.5rem] ;
   }
   .opcao-ativa {
-    @apply shadow-lg bg-[var(--btn-color-menu-atual)];
+    @apply shadow-lg bg-[var(--btn-color-menu-atual)] ;
   }
 }
+
+/*
+@layer components {
+  .opcaosMenu {
+    @apply flex flex-col m-5 mt-[10rem] justify-center items-center gap-5 p-4 sm:mt-[13.3rem] md:mt-[14.5rem] lg:mt-[7rem]  flex-wrap h-[5vh];     
+  }
+  .opcao{
+    @apply flex items-center justify-center bg-[var(--btn-color-menu)] w-[var(--btn-size-X-menu)] h-[var(--btn-size-Y-menu)] text-[1.2rem] text-center text-white font-bold rounded-2xl shadow-2xl shadow-lg sm:text-[1.5rem] lg:w-[10vw] shadow-none;
+  }
+  .opcao-ativa {
+    @apply shadow-lg bg-[var(--btn-color-menu-atual)] lg:h-[10vh];
+  }
+}
+*/
