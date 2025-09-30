@@ -4,6 +4,9 @@
         & div{
             @apply flex flex-col m-4 gap-3;
         }
+        & .divButton{
+            @apply items-center;
+        }
         & div label{
             @apply text-[1rem];
         }

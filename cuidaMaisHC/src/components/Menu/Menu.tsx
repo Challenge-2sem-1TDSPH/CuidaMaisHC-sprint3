@@ -9,7 +9,6 @@ export default function Menu(){
           <Link className={`opcao ${location.pathname === '/contato' ? 'opcao-ativa' : ''}`} to="/contato">Contato</Link>
           <Link className={`opcao ${location.pathname === '/integrantes' ? 'opcao-ativa' : ''}`} to="/integrantes">Integrantes</Link>
           <Link className={`opcao ${location.pathname === '/agendamento' ? 'opcao-ativa' : ''}`} to="/agendamento">Agendamento</Link>
-          <Link className={`opcao ${location.pathname === '/calendario' ? 'opcao-ativa' : ''}`} to="/calendario">Calendário</Link>
           <Link className={`opcao ${location.pathname === '/login-or-create-account' ? 'opcao-ativa' : ''}`} to="/login-or-create-account">Entrar</Link>
           <Link className={`opcao ${location.pathname === '/guia' ? 'opcao-ativa' : ''}`} to="/guia">Guia</Link> 
         </div>

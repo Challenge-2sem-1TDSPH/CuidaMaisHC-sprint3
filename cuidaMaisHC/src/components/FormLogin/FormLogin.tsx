@@ -12,7 +12,7 @@ export default function FormLogin({register, onSubmit}: TipoPropsFormLogin){
                     <label>Senha: </label>
                     <input type="password" {...register("senha", { required: true, maxLength: 50})}/>
                 </div>
-                <div>
+                <div className="divButton">
                     <button type="submit">Entrar</button>
                 </div>
             </form>

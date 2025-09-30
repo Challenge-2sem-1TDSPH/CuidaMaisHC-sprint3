@@ -100,7 +100,7 @@ export default function FormAgendamento({register, onSubmit}: tipoFormAgendament
                     <label>Observações: </label>
                     <input type="text"  placeholder="Opcional"{...register("observacoes", { required: false, maxLength: 200})}/>
                 </div>
-                <div>
+                <div className="divButton">
                     <button type="submit">Agendar</button>
                 </div>
             </form>

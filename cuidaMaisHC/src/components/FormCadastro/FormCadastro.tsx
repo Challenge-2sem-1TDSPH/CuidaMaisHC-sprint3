@@ -20,7 +20,7 @@ export default function FormCadastro({register, onSubmit}: TipoPropsFormCadastro
                     <label>Senha: </label>
                     <input type="password" {...register("senha", { required: true, maxLength: 50})}/>
                 </div>
-                <div>
+                <div className="">
                     <button type="submit">Cadastrar</button>
                 </div>
             </form>

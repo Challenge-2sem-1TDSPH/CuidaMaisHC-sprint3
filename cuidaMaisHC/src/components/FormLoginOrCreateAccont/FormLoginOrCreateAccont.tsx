@@ -8,7 +8,7 @@ export default function FormloginOrCreateAccount({register, onSubmit}: TipoProps
                     <label>Cpf: </label>
                     <input type="text" placeholder="Digite seu cpf"{...register("cpf", { required: true, maxLength: 11})}/>
                 </div>
-                <div>
+                <div className="divButton">
                     <button type="submit">Entrar</button>
                 </div>
             </form>

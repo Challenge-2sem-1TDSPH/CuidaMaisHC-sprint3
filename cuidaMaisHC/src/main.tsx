@@ -9,7 +9,6 @@ import Integrantes from './routes/PagesObrigatorias/Integrantes';
 import FAQ from './routes/PagesObrigatorias/FAQ';
 import Contato from './routes/PagesObrigatorias/Contato';
 import Agendamento from './routes/PagesSolucao/Agendamento';
-import Calendario from './routes/PagesSolucao/Calendario';
 import Login from './routes/PagesSolucao/Login';
 import Cadastro from './routes/PagesSolucao/Cadastro';
 import LoginOrCreateAccount from './routes/PagesSolucao/LoginOrCreateAccount';
@@ -24,7 +23,6 @@ const router = createBrowserRouter([
     {path:"/FAQ", element: <FAQ/>},
     {path:"/contato", element:<Contato/>},
     {path:"/agendamento", element:<Agendamento/>},
-    {path:"/calendario", element:<Calendario/>},
     {path:"/login-or-create-account", element: <LoginOrCreateAccount/>},
     {path:"/login-or-create-account/login/:cpf", element:<Login/>},
     {path:"/login-or-create-account/cadastro", element: <Cadastro/>},
