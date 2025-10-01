@@ -233,7 +233,7 @@
       "observacoes": ""
     },
     {
-      "id": "bccb",
+      "id": "3",
       "cpf": "44750255831",
       "nome": "Moisés Waidemann Molinillo Júnior",
       "telefone": "11976467384",
@@ -241,6 +241,16 @@
       "horario": "13:30",
       "especialidade": "Endocrinologia",
       "observacoes": ""
+    },
+    {
+      "id": "c3eb",
+      "cpf": "44750255831",
+      "nome": "Moisés Waidemann Molinillo Júnior",
+      "telefone": "11976467384",
+      "data": "2025-09-10",
+      "horario": "15:00",
+      "especialidade": "Diagnóstico por Anatomia Patológica ou Citopatologia",
+      "observacoes": "dsa"
     }
   ]
 }
