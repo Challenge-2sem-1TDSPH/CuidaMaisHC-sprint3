@@ -9,7 +9,7 @@
           @apply bg-[var(--btn-color-menu)] flex justify-center items-center w-[8vw] h-[4vh] rounded-full text-white text-[1.5rem] sm:w-[7.5vw] sm:h-[6vh] sm:text-[2rem] md:w-[6vw] lg:w-[4vw] lg:bg-white lg:text-[var(--color-font-black)] lg:rounded-none xl:w-[4vw];
         }
         .return:hover{
-          @apply bg-[var(--color-font-rodape)] lg:rounded-none;
+          @apply bg-[var(--color-font-rodape)] lg:rounded-none transition-all duration-300;
         }
         & .isHome{
           @apply w-[8vw] h-[4vh] sm:w-[7.5vw] md:w-[6vw] lg:w-[4vw];
