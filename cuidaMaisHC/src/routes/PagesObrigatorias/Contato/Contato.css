@@ -1,6 +1,6 @@
 @layer routes {
     .pageContato{
-        @apply flex flex-col text-center items-center;
+        @apply flex flex-col text-center items-center lg:mt-40 xl:mt-50 2xl:mt-60;
         & h1{
             @apply text-[var(--btn-color-menu)] font-bold text-[1.2rem] mt-10 flex flex-wrap
             items-center gap-3;

@@ -1,6 +1,6 @@
 @layer routes{
     .pageFAQ{
-        @apply my-10 p-5;
+        @apply my-10 p-5 lg:mt-50 xl:mt-50 2xl:mt-60;
         & .duvidas{
             @apply p-5 my-10 bg-[var(--color-faq)] rounded-md shadow-lg;
         }

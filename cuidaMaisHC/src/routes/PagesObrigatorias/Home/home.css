@@ -1,16 +1,16 @@
  @layer routes{
     .pageHome{
-        @apply  p-5;
+        @apply p-5 lg:mt-40 xl:mt-40 2xl:mt-40;
         & h1{
             @apply text-[1.2rem] font-bold text-center;
         }
 
         & .sobre{
-            @apply my-16 flex flex-col gap-2 m-6;
+            @apply my-16 flex flex-col gap-2 m-6 text-center;
         }
 
         & .beneficios{
-            @apply my-16 flex flex-col text-[1.2rem] gap-5 items-center;
+            @apply my-16 flex flex-col text-[1.2rem] gap-5 items-center lg:flex-wrap; 
         }
 
         & .cuidaMais{
